@@ -1,0 +1,23 @@
+2026-12-25 07:15:22,508 | WARNING | discord.client | PyNaCl is not installed, voice will NOT be supported
+2026-12-25 07:15:22,508 | WARNING | discord.client | davey is not installed, voice will NOT be supported
+2026-12-25 07:16:00,416 | WARNING | discord.client | PyNaCl is not installed, voice will NOT be supported
+2026-12-25 07:16:00,416 | WARNING | discord.client | davey is not installed, voice will NOT be supported
+2026-12-25 07:18:02,221 | WARNING | discord.client | PyNaCl is not installed, voice will NOT be supported
+2026-12-25 07:18:02,221 | WARNING | discord.client | davey is not installed, voice will NOT be supported
+2026-12-25 07:18:51,032 | WARNING | discord.client | PyNaCl is not installed, voice will NOT be supported
+2026-12-25 07:18:51,048 | WARNING | discord.client | davey is not installed, voice will NOT be supported
+2026-12-25 07:18:51,052 | INFO | discord.client | logging in using static token
+2026-12-25 07:19:55,974 | WARNING | discord.client | PyNaCl is not installed, voice will NOT be supported
+2026-12-25 07:19:55,975 | WARNING | discord.client | davey is not installed, voice will NOT be supported
+2026-12-25 07:19:55,980 | INFO | discord.client | logging in using static token
+2026-12-25 07:19:57,309 | INFO | NORMAZING | Команды синхронизированы.
+2026-12-25 07:19:58,676 | INFO | discord.gateway | Shard ID None has connected to Gateway (Session ID: 1bf196112be9234b68e7fb993460a9d6).
+2026-12-25 07:20:00,715 | INFO | NORMAZING | Запущен как NORMAZING ONLINE#0971 (1584994061054513335)
+2026-12-25 07:24:12,818 | WARNING | discord.client | PyNaCl is not installed, voice will NOT be supported
+2026-12-25 07:24:12,819 | WARNING | discord.client | davey is not installed, voice will NOT be supported
+2026-12-25 07:24:12,823 | INFO | discord.client | logging in using static token
+2026-12-25 07:24:13,895 | INFO | NORMAZING | Команды синхронизированы.
+2026-12-25 07:24:14,772 | INFO | discord.gateway | Shard ID None has connected to Gateway (Session ID: 02852155ec7bd183c2304667cf34e63a).
+2026-12-25 07:24:16,801 | INFO | NORMAZING | Запущен как NORMAZING ONLINE#0971 (1584994061054513335)
+2026-12-25 07:24:58,590 | WARNING | NORMAZING | AI answer error: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+2026-12-25 07:26:44,766 | WARNING | NORMAZING | AI answer error: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.

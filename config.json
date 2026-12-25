@@ -1,0 +1,46 @@
+{
+  "game_api": {
+    "online_url": "",
+    "player_url": "",
+    "api_key_header": "Authorization",
+    "api_key_prefix": "Bearer "
+  },
+  "special_mention": {
+    "target_username": "mamky4",
+    "target_user_id": 0,
+    "timeout_minutes": 5,
+    "enabled": true
+  },
+  "applications": {
+    "channel_id": 0,
+    "ping_everyone": true
+  },
+  "default_log_channel_id": 0,
+  "presence_cycle_seconds": 30,
+  "quiz": {
+    "channel_id": 1585836640125849742,
+    "interval_minutes": 30
+  },
+  "ai": {
+    "enabled": true,
+    "model": "gpt-4o-mini",
+    "moderation_model": "omni-moderation-latest",
+    "answer_only_when_mentioned": true,
+    "serious_log_channel_id": 1584464576395612221,
+    "notify_user_ids": []
+  },
+  "economy": {
+    "daily_min": 100,
+    "daily_max": 250,
+    "message_xp": 5,
+    "message_coins": 2,
+    "message_cooldown_seconds": 60,
+    "voice_xp_per_minute": 2,
+    "voice_coins_per_minute": 1
+  },
+  "advent": {
+    "enabled": true,
+    "start": "2026-12-01",
+    "end": "2026-12-31"
+  }
+}
